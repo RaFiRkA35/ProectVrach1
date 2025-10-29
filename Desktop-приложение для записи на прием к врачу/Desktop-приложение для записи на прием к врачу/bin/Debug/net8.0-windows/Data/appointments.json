@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 4,
+    "DoctorId": 1,
+    "PatientId": 3,
+    "Date": "24 12 2025",
+    "Time": "23:00"
+  },
+  {
+    "Id": 5,
+    "DoctorId": 1,
+    "PatientId": 4,
+    "Date": "24 10 2026",
+    "Time": "18:40"
+  }
+]
